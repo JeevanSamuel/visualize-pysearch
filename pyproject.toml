@@ -1,0 +1,18 @@
+[project]
+name = "visualize-pysearch"
+version = "0.1.0"
+description = "This repository is used to visualize how the Search Algorithms in Python works. This is made for beginners to understand the concepts of Search Algorithms"
+authors = [{name = "Jeevan Samuel Selvaraj"}]
+requires-python = ">=3.9"
+readme = "README.md"
+license = { file = "LICENSE" }
+dependencies = []
+
+keywords = ["python","search","algorithms","visualize","learning"]
+
+[project.urls]
+Homepage = "https://github.com/JeevanSamuel/visualize-pysearch"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
